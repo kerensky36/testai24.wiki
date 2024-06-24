@@ -4,8 +4,8 @@
 * [https://www.youtube.com/watch?v=NMUqvhuDZtQ](https://urldefense.com/v3/__https:/www.youtube.com/watch?v=NMUqvhuDZtQ__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIWQROnv2$) 
 * It will define ‘Artificial’ 
 * 5 diagrams - [https://www.gptechblog.com/5-diagrams-to-help-you-understand-generative-ai/](https://urldefense.com/v3/__https:/www.gptechblog.com/5-diagrams-to-help-you-understand-generative-ai/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIZB10gUU$)
-[https://writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/](https://urldefense.com/v3/__https:/writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIX_Jx0LF$) - Understanding AIs section 
-Impacts on SW development : [https://karpathy.medium.com/software-2-0-a64152b37c35](https://urldefense.com/v3/__https:/karpathy.medium.com/software-2-0-a64152b37c35__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIXACkZko$) - As written in 2017
+* [https://writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/](https://urldefense.com/v3/__https:/writings.stephenwolfram.com/2015/11/how-should-we-talk-to-ais/__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIX_Jx0LF$) - Understanding AIs section 
+* Impacts on SW development : [https://karpathy.medium.com/software-2-0-a64152b37c35](https://urldefense.com/v3/__https:/karpathy.medium.com/software-2-0-a64152b37c35__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIXACkZko$) - As written in 2017
  
 Key concepts in AI, machine learning, deep learning and neural networks
 [https://course.elementsofai.com/1/1](https://urldefense.com/v3/__https:/course.elementsofai.com/1/1__;!!Om_97nCP!CXjM3U8y618m0icUmHIQF1MxnGfXi4rQv5x5mNF0M-1qlfrn_pSLyKgHtETFMeEplQxf70nB1NNHgmWGWFUBIaKwE4pW$)
